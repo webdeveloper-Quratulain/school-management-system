@@ -1,6 +1,7 @@
 {
     "version": 2,
     "buildCommand": "npx prisma generate && npx esbuild src/app.js --bundle --platform=node --format=esm --packages=external --outfile=dist/app.js",
+    "outputDirectory": "public",
     "rewrites": [
         {
             "source": "/(.*)",
